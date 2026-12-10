@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Myanno Smart</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .terms-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .policy-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+            border: 1px solid var(--border);
+        }
+
+        .policy-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 1rem;
+        }
+
+        .policy-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(46, 125, 50, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-right: 1.5rem;
+        }
+
+        .policy-title {
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            margin: 0;
+        }
+
+        .policy-content {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .policy-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .policy-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .policy-list li::before {
+            content: '•';
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 600px) {
+            .policy-card {
+                padding: 2rem;
+            }
+
+            .policy-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+
+            .policy-icon {
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Myannovation Logo" style="height: 40px;">
+                <span class="logo-text">Myannovation</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="activities.html" class="nav-link">Activities</a>
+                <a href="team.html" class="nav-link">Our Team</a>
+                <a href="index.html#products" class="nav-link">Products</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <div class="mobile-toggle" style="display: none; color: var(--primary-dark); font-size: 1.5rem;">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="section"
+        style="padding-top: 150px; padding-bottom: 60px; text-align: center; background: linear-gradient(to bottom, var(--bg-off-white), var(--bg-light));">
+        <div class="container">
+            <h1 class="hero-title reveal" style="font-size: 3rem;">Terms of <span class="gradient-text">Service</span>
+            </h1>
+            <p class="hero-subtitle reveal" style="margin: 0 auto; max-width: 600px;">
+                The rules for using the Myanno Smart app and Myanno devices, and for buying from our shop.
+            </p>
+            <div class="reveal"
+                style="margin-top: 2rem; display: inline-block; padding: 0.5rem 1.5rem; background: rgba(46, 125, 50, 0.1); color: var(--primary-dark); border-radius: 50px; font-weight: 500;">
+                Last Updated: December 11, 2026
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="section">
+        <div class="container terms-container">
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-file-contract"></i></div>
+                    <h2 class="policy-title">About These Terms</h2>
+                </div>
+                <div class="policy-content">
+                    <p>These Terms of Service ("Terms") apply when you use the Myanno Smart mobile app, the Myanno Hub and other Myanno devices, and when you buy from the shop in the app. They are an agreement between you and Myannovation ("we," "our," or "us"). By creating an account or using the app, you agree to these Terms. If you do not agree, please do not use the app.</p>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-user-circle"></i></div>
+                    <h2 class="policy-title">Your Account</h2>
+                </div>
+                <div class="policy-content">
+                    <ul class="policy-list">
+                        <li>You sign in with a code we send to your email. Keep your email account secure, because anyone who can read your email can sign in to your Myanno Smart account.</li>
+                        <li>One email can be used for one account only: either a customer account or an agent account.</li>
+                        <li>Please give correct details (name, phone number and delivery address), so we and your agent can reach you and deliver your order.</li>
+                        <li>You can delete your account at any time in the app (Profile &gt; Delete my account) or on our <a href="https://api.myannovation.com/web/account/delete">account deletion page</a>. See our <a href="privacy.html">Privacy Policy</a> for what happens to your data.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-solar-panel"></i></div>
+                    <h2 class="policy-title">Using the App and Your Devices</h2>
+                </div>
+                <div class="policy-content">
+                    <ul class="policy-list">
+                        <li>The app lets you start and stop pumps, inverters and switches connected to a Myanno Hub, from anywhere. Before you turn a machine on from a distance, make sure it is safe to do so: that no one is working on it, and that the water, wiring and site are ready.</li>
+                        <li>The Myanno Hub works over mobile (SIM) data. If the Hub, your phone or the mobile network has no connection, commands and schedules may be delayed or may not run. Do not rely on the app as the only way to protect people, animals, crops or property.</li>
+                        <li>Readings such as temperature, humidity, speed and power come from the connected sensors and machines and may be delayed or not exact.</li>
+                        <li>Install and wire devices as shown by us or by a qualified installer. Do not change the wiring or open a device yourself.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <h2 class="policy-title">Orders and Payment</h2>
+                </div>
+                <div class="policy-content">
+                    <ul class="policy-list">
+                        <li>Prices are shown in the app in Myanmar kyat (MMK).</li>
+                        <li>You pay by mobile banking or bank transfer to the account shown at checkout, and send a photo of the payment in the app. Your order is confirmed after the payment is checked.</li>
+                        <li>Some orders allow a deposit first and the rest later. <strong>Deposits are not refundable</strong>, including when an order is cancelled.</li>
+                        <li>Only pay to the account shown at checkout in the app. Myanno Agents are independent sellers approved by us; when you buy through an agent, the agent's payment account is shown at checkout.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-truck"></i></div>
+                    <h2 class="policy-title">Delivery</h2>
+                </div>
+                <div class="policy-content">
+                    <ul class="policy-list">
+                        <li>Orders are delivered by local delivery services to the address you give.</li>
+                        <li><strong>Delivery costs are paid by the customer.</strong></li>
+                        <li>Delivery times depend on the delivery service and your location. Please check your order when it arrives and contact us at once if something is missing or damaged in delivery.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-undo-alt"></i></div>
+                    <h2 class="policy-title">No Returns</h2>
+                </div>
+                <div class="policy-content">
+                    <p><strong>We do not accept returns or give refunds</strong> for products once they are delivered, except under the warranty below. Please read the product details in the app, or ask us or your agent, before you order.</p>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h2 class="policy-title">Warranty</h2>
+                </div>
+                <div class="policy-content">
+                    <ul class="policy-list">
+                        <li>Myanno devices come with a <strong>6-month warranty</strong> from the date of delivery.</li>
+                        <li>The warranty covers faults in materials and workmanship. We will repair or replace the faulty device, at our choice.</li>
+                        <li>The warranty does not cover damage from wrong wiring or installation, misuse, water, fire, lightning, power surges, accidents, normal wear, or devices that were opened, changed or repaired by someone other than us or our installer.</li>
+                        <li>To make a warranty claim, contact us with your order number and a description or photo of the problem.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-gift"></i></div>
+                    <h2 class="policy-title">Rewards</h2>
+                </div>
+                <div class="policy-content">
+                    <p>Points, levels and gifts in the app have no cash value and cannot be exchanged for money. We may change the rewards, points needed or gifts available at any time.</p>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h2 class="policy-title">Limits of Our Responsibility</h2>
+                </div>
+                <div class="policy-content">
+                    <ul class="policy-list">
+                        <li>We work to keep the app and service available, but we cannot promise that it will always run without interruption or errors.</li>
+                        <li>As far as the law allows, we are not responsible for indirect losses such as lost crops, lost income or lost business caused by delays, connection problems, wrong readings or machines not starting or stopping.</li>
+                        <li>Nothing in these Terms removes rights that you have under the law and that cannot be removed by agreement.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h2 class="policy-title">Changes to These Terms</h2>
+                </div>
+                <div class="policy-content">
+                    <p>We may update these Terms from time to time. The date at the top of this page shows the last change. If you keep using the app after a change, the new Terms apply to you.</p>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="policy-card reveal">
+                <div class="policy-header">
+                    <div class="policy-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h2 class="policy-title">Contact Us</h2>
+                </div>
+                <div class="policy-content">
+                    <p>If you have a question about these terms, an order or a warranty claim, contact us. You can also use Help &gt; Contact us in the app.
+                    </p>
+                    <div
+                        style="margin-top: 1.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 12px; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <span style="display: flex; align-items: center;"><i class="fas fa-envelope"
+                                style="color: var(--primary); margin-right: 1rem; width: 20px;"></i>
+                            info@myannovation.com</span>
+                        <span style="display: flex; align-items: center;"><i class="fas fa-phone"
+                                style="color: var(--primary); margin-right: 1rem; width: 20px;"></i> +959
+                            750272225</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-3">
+                <!-- Column 1: Info -->
+                <div>
+                    <h3>Myannovation</h3>
+                    <p>
+                        Empowering farmers with smart technology solutions. Building a sustainable future for
+                        agriculture.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/people/Myannovation/61566547287081/" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Newsletter -->
+                <div>
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for updates.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Email" class="newsletter-input" required>
+                        <button type="submit" class="btn-newsletter">Go</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Myannovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
